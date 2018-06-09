@@ -1,3 +1,8 @@
+### How to enter the recovery?
+1. Press `volume up` and `power button` simultaneously
+2. Release it when you see the "Booting..." text
+3. You are in.
+
 ### How to install a new recovery?
 
 1. [Enter the bootloader](Bootloader#user-content-how-to-enter-the-bootloader)
