@@ -18,7 +18,7 @@
    * Product ID: `*#*#1357946#*#*`
 4. Save the generated **&lt;hash&gt;**
 5. [Enter the bootloader](#user-content-how-to-enter-the-bootloader)
-   * [prerequisite: [install adb and fastboot on computer](#)]
+   * [prerequisite: [install adb and fastboot on computer](PC-Tools#user-content-how-to-use-adb-and-fastboot-on-my-computer)]
 6. Make sure the phone is connected to your computer with `fastboot devices`
    * If not, your adb/fastboot installation is flawed.
 7. Run `fastboot oem unlock **&lt;hash&gt;** to unlock the bootloader. You are done.
