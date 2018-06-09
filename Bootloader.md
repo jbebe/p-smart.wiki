@@ -17,7 +17,7 @@
    * IMEI number of the primary SIM card
    * Product ID: `*#*#1357946#*#*`
 4. Save the generated **&lt;hash&gt;**
-5. [Enter the bootloader](#enter)
+5. [Enter the bootloader](#user-content-how-to-enter-the-bootloader)
    * [prerequisite: [install adb and fastboot on computer](#)]
 6. Make sure the phone is connected to your computer with `fastboot devices`
    * If not, your adb/fastboot installation is flawed.
