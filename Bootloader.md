@@ -22,7 +22,7 @@
 6. Make sure the phone is connected to your computer with `fastboot devices`
    * If not, your adb/fastboot installation is flawed, install it again.
 7. Run `fastboot oem unlock <hash>` to unlock the bootloader.
-8. To ensure you really unlocked it, the two abbreviation in the middle of the screen should be red.
+8. To ensure you really unlocked it, the two abbreviation (OEM and FRP) in the middle of the screen should be red.
 9. You are done.
 
 ### How to lock bootloader?
