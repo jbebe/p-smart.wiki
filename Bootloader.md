@@ -21,6 +21,6 @@
    * [prerequisite: [install adb and fastboot on computer](PC-Tools#user-content-how-to-use-adb-and-fastboot-on-my-computer)]
 6. Make sure the phone is connected to your computer with `fastboot devices`
    * If not, your adb/fastboot installation is flawed, install it again.
-7. Run `fastboot oem unlock **&lt;hash&gt;** to unlock the bootloader. You are done.
+7. Run `fastboot oem unlock **&lt;hash&gt;**` to unlock the bootloader. You are done.
 
 ### How to lock bootloader?
