@@ -10,3 +10,6 @@
 * https://logout.hu/bejegyzes/bubus66/huawei_firmware_finder_hasznalata.html
 
 ### How to restore original recovery?
+1. Download the stock recovery
+   * https://drive.google.com/file/d/1dFFjCG2xeg9E08SZFA7jC9y21iX1sJgD/view?usp=drivesdk
+2. 
