@@ -1,4 +1,3 @@
-https://www.android-hilfe.de/forum/root-custom-roms-modding-fuer-huawei-p-smart.3319/huawei-p-smart-how-to-root-twrp-root-anleitung.866625.html
 
 ### How to restore the original ROM?
 1. Download the ROM
